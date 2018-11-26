@@ -21,4 +21,4 @@ Por ahora estamos en pleno prototipado, desarrollo y prueba de nuestro proyecto,
     2. [Primer inicio](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/6.-Configuraci%C3%B3n-y-primer-inicio#primer-inicio)
     2.1 [Cambiar la contraseña de fábrica](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/6.-Configuraci%C3%B3n-y-primer-inicio#cambiar-la-contrase%C3%B1a-de-f%C3%A1brica)
     2.2 [Configuraciones básicas](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/6.-Configuraci%C3%B3n-y-primer-inicio#configuraciones-b%C3%A1sicas)
-7. [Instalación de paquetes necesarios]()
+7. [Instalación de paquetes necesarios](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/7.-Instalaci%C3%B3n-de-paquetes-necesarios)
