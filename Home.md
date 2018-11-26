@@ -12,6 +12,8 @@ Por ahora estamos en pleno prototipado, desarrollo y prueba de nuestro proyecto,
     2. [Legislación vigente](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/3.-C%C3%B3mo-se-llenan%3F#legislaci%C3%B3n-vigente)
     3. [Código de conducta](https://github.com/CutSomeSlack/CajitaDigitalAbierta/blob/master/C%C3%B3digo%20de%20conducta)
 4. [Requisitos de hardware](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/4.-Requisitos-de-hardware)
-5. [Requisitos de software para la instalación](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/5.-Requisitos-de-software)
+5. [Requisitos de software](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/5.-Requisitos-de-software)
+    1. [Descarga e instalación del sistema operativo](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/5.-Requisitos-de-software#descarga-e-instalaci%C3%B3n-del-sistema-operativo)
+    2. [Graba Raspbian a la tarjeta micro SD](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/5.-Requisitos-de-software#graba-raspbian-a-la-tarjeta-micro-sd)
 6. [Configuración y primer inicio]()
-7. [Instalación de paquetes necesarios]
+7. [Instalación de paquetes necesarios]()
