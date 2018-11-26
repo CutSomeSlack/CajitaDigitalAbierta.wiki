@@ -15,5 +15,5 @@ Por ahora estamos en pleno prototipado, desarrollo y prueba de nuestro proyecto,
 5. [Requisitos de software](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/5.-Requisitos-de-software)
     1. [Descarga e instalación del sistema operativo](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/5.-Requisitos-de-software#descarga-e-instalaci%C3%B3n-del-sistema-operativo)
     2. [Graba Raspbian a la tarjeta micro SD](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/5.-Requisitos-de-software#graba-raspbian-a-la-tarjeta-micro-sd)
-6. [Configuración y primer inicio]()
+6. [Configuración y primer inicio](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/6.-Configuraci%C3%B3n-y-primer-inicio)
 7. [Instalación de paquetes necesarios]()
