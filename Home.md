@@ -8,7 +8,7 @@ Por ahora estamos en pleno prototipado, desarrollo y prueba de nuestro proyecto,
 1. [Qué es?](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/1.-Qu%C3%A9-es%3F)
 2. [Para qué?](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/2.-Para-qu%C3%A9%3F)
 3. [Cómo se llenan?](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/3.-C%C3%B3mo-se-llenan%3F)
-    1. [Licencias](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/3.-C%C3%B3mo-se-llenan%3F#licencias)
+    1. [Formulario](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/3.-C%C3%B3mo-se-llenan%3F#formulario)
     2. [Tipos de archivos permitidos](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/3.-C%C3%B3mo-se-llenan%3F#tipos-de-archivos-permitidos)    
     3. [Legislación vigente](https://github.com/CutSomeSlack/CajitaDigitalAbierta/wiki/3.-C%C3%B3mo-se-llenan%3F#legislaci%C3%B3n-vigente)
     4. [Código de conducta](https://github.com/CutSomeSlack/CajitaDigitalAbierta/blob/master/C%C3%B3digo%20de%20conducta)
